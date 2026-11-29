@@ -1,0 +1,15 @@
+{
+  "name": "bulk-sms-sender",
+  "version": "1.0.0",
+  "description": "Simple bulk SMS sender website (Node.js + Express + Twilio)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "twilio": "^5.3.0"
+  }
+}
